@@ -158,17 +158,15 @@ python -m streamlit run dashboard.py
 The dashboard will open in your browser.
 
 ---
-
 ## 📊 Dashboard Preview
 
-Add your dashboard screenshots to the `screenshots/` folder and display them here.
+### Dashboard Overview
 
-Example:
+![Sales Business Dashboard](screenshots/dashboard_top.png)
 
-```text
-screenshots/
-├── dashboard_top.png
-└── dashboard_bottom.png
+### Dashboard Analysis
+
+![Sales Dashboard Analysis](screenshots/dashboard_bottom.png)
 ```
 
 ---
@@ -205,3 +203,5 @@ https://github.com/Wasim11A/sales-data-analysis-dashboard
 
 **Dataset:**
 https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+
+#Spython -m streamlit run dashboard.py
